@@ -21,7 +21,7 @@ cand = C["cand"][order]; tgt = C["target"][order]
 names = json.load(open(os.environ["MAPGRAPH_DATA_DIR"]+"/names.json"))
 name_id = {n:i for i,n in enumerate(names)}
 PROJ = np.zeros(len(names), bool)
-for line in open('/Users/sam/mathmap_data/projflags.tsv'):
+for line in open('/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/projflags.tsv'):
     n, isp, iscls = line.rstrip('\n').split('\t')
     if int(iscls)==1 and n in name_id: PROJ[name_id[n]]=True
 import numpy as _np

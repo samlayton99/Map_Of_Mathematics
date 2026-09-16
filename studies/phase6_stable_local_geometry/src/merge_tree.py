@@ -24,7 +24,7 @@ def load_common():
     nodes = np.load(os.path.join(P5DATA, "nodes.npz"))
     names = json.load(open(os.path.join(P5DATA, "names.json")))
     area = {}
-    for line in open("/Users/sam/mathmap_data/all_modules.tsv"):
+    for line in open("/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv"):
         n, m = line.rstrip("\n").split("\t")
         if m.startswith("Mathlib."):
             area[n] = m.split(".")[1]

@@ -39,7 +39,7 @@ MAX_SEEDS = 5
 P5DATA = os.path.normpath(os.path.join(HERE, "..", "..",
                                        "phase5_multiscale_navigation", "data"))
 OUT = os.path.normpath(os.path.join(HERE, "..", "data", "llm_vs_map"))
-MODULES_TSV = "/Users/sam/mathmap_data/all_modules.tsv"
+MODULES_TSV = "/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv"
 
 nodes, names, area, aname = load_common()
 depth = nodes["depth"].astype(np.int32)

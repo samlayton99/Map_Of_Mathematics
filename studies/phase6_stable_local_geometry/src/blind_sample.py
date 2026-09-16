@@ -26,7 +26,7 @@ import lean_source as LS                                   # noqa: E402
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
 P5DATA = os.path.normpath(
     os.path.join(ROOT, "..", "phase5_multiscale_navigation", "data"))
-MODULES_TSV = "/Users/sam/mathmap_data/all_modules.tsv"
+MODULES_TSV = "/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv"
 OUT = os.path.join(ROOT, "data", "blind")
 
 SEED = 20260907

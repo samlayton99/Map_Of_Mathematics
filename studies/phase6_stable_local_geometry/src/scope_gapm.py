@@ -10,7 +10,7 @@ import numpy as np
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 OUT = os.path.join(ROOT, "data", "map_final")
 P5 = os.path.normpath(os.path.join(ROOT, "..", "phase5_multiscale_navigation", "data"))
-MODULES_TSV = os.environ.get("MAPGRAPH_MODULES_TSV", "/Users/sam/mathmap_data/all_modules.tsv")
+MODULES_TSV = os.environ.get("MAPGRAPH_MODULES_TSV", "/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv")
 
 names = json.load(open(os.path.join(P5, "names.json")))
 n = len(names)

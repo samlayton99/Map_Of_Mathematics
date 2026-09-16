@@ -2,7 +2,7 @@
 """Locate a Lean declaration's source text in the corpus checkout.
 
 Given a fully-qualified declaration name and its module (from
-/Users/sam/mathmap_data/all_modules.tsv) this finds the declaration header
+/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv) this finds the declaration header
 (its STATEMENT) and, optionally, the body/proof source.
 
 Resolution is purely textual. Every file is indexed once, keyed by the fully

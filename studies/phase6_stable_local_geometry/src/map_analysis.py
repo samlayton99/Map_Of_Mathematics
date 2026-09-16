@@ -26,7 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import map_graph as MG  # noqa: E402
 
 MODULES_TSV = os.environ.get(
-    "MAPGRAPH_MODULES_TSV", "/Users/sam/mathmap_data/all_modules.tsv")
+    "MAPGRAPH_MODULES_TSV", "/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv")
 
 EDGE_SETS = ["E4_flat", "E4", "EL0"]
 

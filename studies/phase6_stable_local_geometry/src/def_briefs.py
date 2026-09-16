@@ -26,7 +26,7 @@ import lean_source as LS                                   # noqa: E402
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
 OUT = os.path.join(ROOT, "data", "blind2")
 BATCHES = os.path.join(OUT, "batches")
-MODULES_TSV = "/Users/sam/mathmap_data/all_modules.tsv"
+MODULES_TSV = "/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv"
 
 SEED = 20260911
 SHUFFLE_STRIDE = 7919

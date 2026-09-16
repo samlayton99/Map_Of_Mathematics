@@ -17,7 +17,7 @@ for s in sets:
 
 os.environ["MAPGRAPH_DATA_DIR"] = P5
 os.environ["MAPGRAPH_OUT_DIR"] = outdir
-os.environ.setdefault("MAPGRAPH_MODULES_TSV", "/Users/sam/mathmap_data/all_modules.tsv")
+os.environ.setdefault("MAPGRAPH_MODULES_TSV", "/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv")
 
 sys.path.insert(0, os.path.join(ROOT, "src"))
 import map_graph as MG            # noqa: E402

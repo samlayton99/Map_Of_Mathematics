@@ -47,7 +47,7 @@ print(f"dated files: {len(fdate)}")
 
 # decl -> file via module name
 mod_of = {}
-for line in open("/Users/sam/mathmap_data/all_modules.tsv"):
+for line in open("/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv"):
     n, _, m = line.rstrip("\n").partition("\t")
     mod_of[n] = m
 decl_date = np.full(len(names), "", dtype=object)

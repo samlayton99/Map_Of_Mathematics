@@ -23,7 +23,7 @@ Depth is exact: SCC condensation + longest path on the condensation DAG
 import json, os, sys
 import numpy as np
 
-DUMP = os.path.expanduser("~/mathmap_data/mathlib_deps7.jsonl")
+DUMP = os.path.expanduser("~/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/mathlib_deps7.jsonl")
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.normpath(os.path.join(HERE, "..", "data"))
 LOAD_ROLES = (0, 1, 2, 7)

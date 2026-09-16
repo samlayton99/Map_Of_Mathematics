@@ -21,7 +21,7 @@ OUT="$ROOT/data/map_final"
 
 export MAPGRAPH_DATA_DIR="$DATA"
 export MAPGRAPH_OUT_DIR="$OUT"
-export MAPGRAPH_MODULES_TSV="${MAPGRAPH_MODULES_TSV:-/Users/sam/mathmap_data/all_modules.tsv}"
+export MAPGRAPH_MODULES_TSV="${MAPGRAPH_MODULES_TSV:-/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv}"
 
 mkdir -p "$ROOT/logs" "$OUT"
 

@@ -1,7 +1,7 @@
 #!/bin/bash
-# Poll for /Users/sam/mathmap_data/all_modules.tsv to stop growing.
+# Poll for /Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv to stop growing.
 # At most 10 checks, 120s apart. Never blocks the foreground.
-F=/Users/sam/mathmap_data/all_modules.tsv
+F=/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/all_modules.tsv
 LOG=/Users/sam/my-repos/research/Map_Of_Mathematics/studies/phase6_stable_local_geometry/logs/poll_modules.log
 mkdir -p "$(dirname "$LOG")"
 : > "$LOG"

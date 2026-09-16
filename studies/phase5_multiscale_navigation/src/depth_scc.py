@@ -29,7 +29,7 @@ SCRATCH = "/private/tmp/claude-501/-Users-sam-my-repos-research-Map-Of-Mathemati
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.normpath(os.path.join(HERE, "..", "data"))
 DUMP_CANDIDATES = [
-    os.path.expanduser("~/mathmap_data/mathlib_deps7.jsonl"),
+    os.path.expanduser("~/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/mathlib_deps7.jsonl"),
     os.path.join(SCRATCH, "mathlib_deps7.jsonl"),
 ]
 

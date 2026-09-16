@@ -29,7 +29,7 @@ P6 = os.path.normpath(os.path.join(HERE, ".."))
 node = {"gen": hv.gen, "depth": hv.depth, "kind": hv.nodes["kind"], "pr": hv.nodes["pr"]}
 
 FACTS = {}
-for line in open("/Users/sam/mathmap_data/envfacts.tsv"):
+for line in open("/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/envfacts.tsv"):
     p = line.rstrip("\n").split("\t")
     if len(p) < 10:
         continue

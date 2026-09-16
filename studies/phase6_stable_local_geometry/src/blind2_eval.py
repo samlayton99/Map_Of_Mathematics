@@ -26,7 +26,7 @@ P6 = os.path.normpath(os.path.join(HERE, ".."))
 B = os.path.join(P6, "data", "blind2")
 node = {"gen": hv.gen, "depth": hv.depth, "kind": hv.nodes["kind"], "pr": hv.nodes["pr"]}
 CLASSPROJ = set()
-for line in open("/Users/sam/mathmap_data/projflags.tsv"):
+for line in open("/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/projflags.tsv"):
     n, isp, iscls = line.rstrip("\n").split("\t")
     if int(iscls) == 1:
         CLASSPROJ.add(n)

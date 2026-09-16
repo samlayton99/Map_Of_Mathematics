@@ -35,7 +35,7 @@ DEGBINS = np.array([0, 1, 2, 3, 6, 11, 10**9])
 degbin_all = np.searchsorted(DEGBINS, odeg, side="right")
 
 # load provenance
-prov_files = sorted(glob.glob("/Users/sam/mathmap_data/prov/prov_*.json"))
+prov_files = sorted(glob.glob("/Users/sam/my-repos/research/Map_Of_Mathematics/bigdata/mathmap_data/prov/prov_*.json"))
 decl_refs = {}
 for pf in prov_files:
     d = json.load(open(pf))
