@@ -1,24 +1,11 @@
-# Lean build cache (regenerable, multi-GB)
-.lake/
-**/.lake/
-
-# External clone: Mathematics in Lean tutorial (upstream leanprover-community)
-learning/lean/tutorial/
-
-# Compiled artifacts
-*.dSYM/
-learning/cpp/cpp_intro
-
-# Python / OS noise
-__pycache__/
-*.pyc
+# Repository-wide caches and local agent state.
 .DS_Store
-bigdata/
-
-# test/analysis caches and generated outputs
+__pycache__/
+*.py[cod]
 .pytest_cache/
-tools/output/
-viz/data.js
+.lake/
+.claude/
 
-# Loose CLI study outputs (regenerable: mathrecord study <file> <out>)
-studies/*.study.json
+# Large map data and external mathlib checkout stay local.
+map/bigdata/
+map/corpusenv/mathlib/

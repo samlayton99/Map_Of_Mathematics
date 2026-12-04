@@ -1,0 +1,31 @@
+digraph Theorem {
+graph [rankdir=TB, newrank=true, splines=spline, nodesep=0.38, ranksep=0.62, pad=0.22, bgcolor="white", outputorder=edgesfirst, fontname="Helvetica", labelloc=t, label=<<FONT FACE="Georgia" POINT-SIZE="24">Euclidean division</FONT>>];
+node [shape=ellipse, style=filled, margin="0.04,0.03", penwidth=1.25, fontname="Helvetica", fontcolor="#192c39"];
+edge [arrowhead=normal, arrowsize=0.72, penwidth=1.35];
+subgraph cluster_context {
+graph [label="Context", labeljust=l, labelloc=t, fontsize=15, fontcolor="#415568", style="rounded", color="#c7d1d8", margin=16];
+"H1" [id="H1", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="9" COLOR="#12605b">BIND &#183; H1</FONT></TD></TR><TR><TD><FONT FACE="Georgia" POINT-SIZE="18"><I>a</I> : ℕ</FONT></TD></TR><TR><TD><FONT FACE="Courier" POINT-SIZE="10">bind a : Nat;</FONT></TD></TR></TABLE>>, tooltip="H1 · input\na : \\mathbb{N}\nbind a : Nat;", color="#589d91", fillcolor="#e1f4ec"];
+"H2" [id="H2", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="9" COLOR="#12605b">BIND &#183; H2</FONT></TD></TR><TR><TD><FONT FACE="Georgia" POINT-SIZE="18"><I>b</I> : ℕ</FONT></TD></TR><TR><TD><FONT FACE="Courier" POINT-SIZE="10">bind b : Nat;</FONT></TD></TR></TABLE>>, tooltip="H2 · input\nb : \\mathbb{N}\nbind b : Nat;", color="#589d91", fillcolor="#e1f4ec"];
+"H3" [id="H3", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="9" COLOR="#7c451a">ASSERT &#183; H3</FONT></TD></TR><TR><TD><FONT FACE="Georgia" POINT-SIZE="18">0 &lt; <I>b</I></FONT></TD></TR><TR><TD><FONT FACE="Courier" POINT-SIZE="10">assume _hb : 0 &lt; b;</FONT></TD></TR></TABLE>>, tooltip="H3 · assumption\n0 < b\nassume _hb : 0 < b;", color="#ce9d63", fillcolor="#fff1da"];
+"H4" [id="H4", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="9" COLOR="#633e83">DEF &#183; H4</FONT></TD></TR><TR><TD><FONT FACE="Georgia" POINT-SIZE="18"><I>q</I> := <I>a</I> / <I>b</I></FONT></TD></TR><TR><TD><FONT FACE="Courier" POINT-SIZE="10">define q : Nat := a / b;</FONT></TD></TR></TABLE>>, tooltip="H4 · definition\nq \\mathrel{:=} a / b\ndefine q : Nat := a / b;", color="#a186bb", fillcolor="#f1e9fa"];
+}
+subgraph cluster_target {
+graph [label="Target", labeljust=l, labelloc=t, fontsize=15, fontcolor="#415568", style="rounded", color="#c7d1d8", margin=16];
+"T1" [id="T1", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="9" COLOR="#12605b">BIND &#183; T1</FONT></TD></TR><TR><TD><FONT FACE="Georgia" POINT-SIZE="18">∃ <I>r</I> : ℕ</FONT></TD></TR><TR><TD><FONT FACE="Courier" POINT-SIZE="10">exists r : Nat,</FONT></TD></TR></TABLE>>, tooltip="T1 · witness\n\\exists r : \\mathbb{N}\nexists r : Nat,\n      all { assert a = b * q + r; assert r < b }", color="#589d91", fillcolor="#e1f4ec"];
+"T2" [id="T2", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="9" COLOR="#2b5085">COMP &#183; T2</FONT></TD></TR><TR><TD><FONT FACE="Georgia" POINT-SIZE="18">∧</FONT></TD></TR><TR><TD><FONT FACE="Courier" POINT-SIZE="10">all {</FONT></TD></TR></TABLE>>, tooltip="T2 · and\n\\land\nall { assert a = b * q + r; assert r < b }", color="#7798c0", fillcolor="#e6effc"];
+"T3" [id="T3", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="9" COLOR="#7c451a">ASSERT &#183; T3</FONT></TD></TR><TR><TD><FONT FACE="Georgia" POINT-SIZE="18"><I>a</I> = <I>b</I> · <I>q</I> + <I>r</I></FONT></TD></TR><TR><TD><FONT FACE="Courier" POINT-SIZE="10">assert a = b * q + r</FONT></TD></TR></TABLE>>, tooltip="T3 · judgment\na = b \\cdot q + r\nassert a = b * q + r", color="#ce9d63", fillcolor="#fff1da"];
+"T4" [id="T4", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="9" COLOR="#7c451a">ASSERT &#183; T4</FONT></TD></TR><TR><TD><FONT FACE="Georgia" POINT-SIZE="18"><I>r</I> &lt; <I>b</I></FONT></TD></TR><TR><TD><FONT FACE="Courier" POINT-SIZE="10">assert r &lt; b</FONT></TD></TR></TABLE>>, tooltip="T4 · judgment\nr < b\nassert r < b", color="#ce9d63", fillcolor="#fff1da"];
+}
+"H2" -> "H3" [id="edge0", style=dashed, color="#7f7466", weight=1, tooltip="reference: H2 → H3 (b)"];
+"H1" -> "H4" [id="edge1", style=dashed, color="#7f7466", weight=1, tooltip="reference: H1 → H4 (a)"];
+"H2" -> "H4" [id="edge2", style=dashed, color="#7f7466", weight=1, tooltip="reference: H2 → H4 (b)"];
+"T1" -> "T2" [id="edge3", style=solid, color="#344f68", weight=5, tooltip="scope: T1 → T2 (body)"];
+"T2" -> "T3" [id="edge4", style=solid, color="#344f68", weight=5, tooltip="scope: T2 → T3 (1)"];
+"H1" -> "T3" [id="edge5", style=dashed, color="#7f7466", weight=1, tooltip="reference: H1 → T3 (a)"];
+"H2" -> "T3" [id="edge6", style=dashed, color="#7f7466", weight=1, tooltip="reference: H2 → T3 (b)"];
+"H4" -> "T3" [id="edge7", style=dashed, color="#7f7466", weight=1, tooltip="reference: H4 → T3 (q)"];
+"T1" -> "T3" [id="edge8", style=dashed, color="#7f7466", weight=1, tooltip="reference: T1 → T3 (r)"];
+"T2" -> "T4" [id="edge9", style=solid, color="#344f68", weight=5, tooltip="scope: T2 → T4 (2)"];
+"T1" -> "T4" [id="edge10", style=dashed, color="#7f7466", weight=1, tooltip="reference: T1 → T4 (r)"];
+"H2" -> "T4" [id="edge11", style=dashed, color="#7f7466", weight=1, tooltip="reference: H2 → T4 (b)"];
+}

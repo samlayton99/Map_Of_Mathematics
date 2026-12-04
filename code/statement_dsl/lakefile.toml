@@ -1,0 +1,18 @@
+name = "statement_dsl"
+version = "0.1.0"
+defaultTargets = ["StatementDSL", "Surface", "Exposure", "Inspect", "Visual"]
+
+[[lean_lib]]
+name = "StatementDSL"
+
+[[lean_lib]]
+name = "Surface"
+
+[[lean_lib]]
+name = "Exposure"
+
+[[lean_lib]]
+name = "Inspect"
+
+[[lean_lib]]
+name = "Visual"

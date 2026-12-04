@@ -1,0 +1,35 @@
+{
+  "mismatched_rule_rejected": true,
+  "views": [
+    {
+      "context_frames": 14,
+      "declaration": "intermediate_value_Icc",
+      "definitionally_equal": true,
+      "kernel_checked_contextual_iff": true,
+      "original": "atom",
+      "reimport_maximal_context": 16,
+      "rule": "MathlibViews.intervalImageView",
+      "view": "forall(implies(and(atom,atom),exists(and(and(atom,atom),atom))))"
+    },
+    {
+      "context_frames": 2,
+      "declaration": "existsUnique_eq",
+      "definitionally_equal": true,
+      "kernel_checked_contextual_iff": true,
+      "original": "atom",
+      "reimport_maximal_context": 2,
+      "rule": "MathlibViews.uniqueView",
+      "view": "exists(and(atom,forall(implies(atom,atom))))"
+    },
+    {
+      "context_frames": 3,
+      "declaration": "Sylow.nonempty",
+      "definitionally_equal": false,
+      "kernel_checked_contextual_iff": true,
+      "original": "atom",
+      "reimport_maximal_context": 3,
+      "rule": "MathlibViews.nonemptyView",
+      "view": "exists(true)"
+    }
+  ]
+}
