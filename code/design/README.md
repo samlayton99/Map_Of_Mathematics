@@ -4,6 +4,7 @@
 
 | Note | Purpose |
 |---|---|
+| [Field terminology](field-terminology.md) | Expert-facing description, standard vocabulary, primary references, and boundaries between familiar techniques and proposed contributions. |
 | [The theorem language](theorem-language.md) | The four clause families, scoped context and target, definitions, and the spectral-theorem example. |
 | [What changes when a theorem is edited?](10-recent-ideas.md) | Three anchored query modes, mathematical edits, structural diffs, and candidate storage. |
 | [How the design got here](design-history.md) | Earlier syntax and assumptions, with reasons to keep or retire them. |

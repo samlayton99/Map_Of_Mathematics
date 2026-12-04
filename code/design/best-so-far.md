@@ -2,6 +2,14 @@
 
 Consolidated December 4, 2026. This is the current synthesis, not a final architecture or a claim that the research problem is solved. It incorporates the final decisions in **Organize repo into map and code folders**, read alongside **Consider New Ideas**, the supplied DSL documents, and the repository evidence. Earlier proposals remain in the [source archive](../archive/README.md).
 
+## Description in established terminology
+
+This is a **human-oriented mathematical specification language**, with a **typed, scoped intermediate representation (IR)**, a **dependent context (telescope)** and target proposition, and **elaboration to Lean**. The proposed normalization problem is **canonicalization modulo a specified equivalence relation on formulations**. Later stages connect to **theory exploration**, **logical abduction**, **proof refactoring**, and **mathematical knowledge management**.
+
+These terms locate the project among existing work; they do not claim that its standard components are inventions. Lean supplies a precedent for elaboration and source-linked metadata; OMDoc/MMT addresses modular mathematical knowledge and theory interpretations. The research question here is whether organizing edits and proof reuse around mathematical formulations gives people useful control over mathematics with less need to inspect underlying arguments. [Lean elaboration](https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/) · [MMT](https://kwarc.info/systems/mmt/)
+
+The [field terminology guide](field-terminology.md) gives the detailed vocabulary, primary references, and a short expert-facing description. It also separates candidate techniques such as e-graphs from guarantees the project has actually established.
+
 ## What we are trying to make possible
 
 We want people to work with mathematics beyond the amount of argument they can hold in their heads. They should be able to formulate a situation, use its consequences, change its assumptions, and recognize new possibilities while a formal system checks the underlying reasoning. They should also be able to inspect the particular detail that matters when an abstraction stops being sufficient.
@@ -22,7 +30,7 @@ Linear algebra is the setting for developing the ideas with Sam. The wider tests
 
 **Make a mathematical formulation an explicit, editable object.** A theorem has a context describing what is supplied or assumed and a target describing what is guaranteed. Both contain scoped clauses and share references to the same objects. Definitions belong in this first stage too.
 
-Write this as $\Gamma \vdash G$: $\Gamma$ is the context and $G$ is the target. The context is an ordered sequence of declarations, assumptions, and local definitions. Each entry can depend on earlier entries. The target is a nested logical expression that can introduce its own local inputs, witnesses, conditions, and definitions. Calling these two interconnected DAGs is useful, provided we retain the different meanings of containment, scope, and references.
+Treat this as a **context–goal pair**: $\Gamma$ is the context and $G$ is the target. The notation $\Gamma \vdash G$ describes the judgment we seek to establish, not an assertion that the pending goal is already proved. The context is an ordered sequence of declarations, assumptions, and local definitions. Each entry can depend on earlier entries. The target is a nested logical expression that can introduce its own local inputs, witnesses, conditions, and definitions. Calling these two interconnected DAGs is useful, provided we retain the different meanings of containment, scope, and references.
 
 Consider a square real matrix $A$ and a vector $b$. A schematic statement is:
 
@@ -75,6 +83,8 @@ This is stronger than deterministic printing. A compiler can deterministically p
 Naming a property also differs from explicitly selecting one of its characterizations. Writing `Coprime(a,b)` delegates a representation choice. Writing a particular gcd equation makes an explicit formulation choice. The source needs to retain that distinction even when both happen to lower to the same Lean expression. Under appropriate domains and assumptions, the map should record checked relationships between the formulations.
 
 The final chat requires common compilation within a class; the preceding discussion also preserves explicit characterization choices as distinct formulations. Both can be retained by distinguishing authored formulations from their compiled representatives. Exactly which formulations are admitted to which class, and what operations respect the explicit choice, still needs specification. This document records the requirement without pretending that the quotient or its algorithm has been chosen.
+
+**Here “formulation equivalence” cannot simply mean arbitrary provable logical equivalence.** Any two proved closed propositions imply each other, so that relation would identify all established theorems. The admissible transformations and preserved mathematical interface must be specified. Checking an equivalence certificate is also distinct from discovering one or computing a canonical form. This sharpens the open class-membership question; it does not select a relation in this document.
 
 A practical first theory of equivalence should name its supported transformations and conditions. Renaming bound variables, reordering independent declarations, moving suitable outer assumptions across the context boundary, and applying registered mathematical equivalences are different operations. General mathematical equivalence is not established merely because two graphs look alike. Quantifier order and shared witnesses remain part of the mathematics.
 
